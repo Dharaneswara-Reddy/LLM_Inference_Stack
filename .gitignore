@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Data is downloaded and derived, never committed
+data/
+
+# Model weights and checkpoints are large and downloaded, never committed
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoints/
+
+# Go build output
+/bin/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Agent tooling stays local
+CLAUDE.md
+AGENTS.md
+.claude/
+graphify-out/
