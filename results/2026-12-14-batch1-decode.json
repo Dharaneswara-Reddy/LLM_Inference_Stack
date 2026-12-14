@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "gpu": "Tesla T4",
+  "vllm": "0.35.0",
+  "torch": "2.14.0+cu130",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dtype": "half",
+  "max_tokens": 512,
+  "runs": [
+    {
+      "ttft_s": 0.024551027999905273,
+      "tokens": 512,
+      "decode_tok_s": 170.65490303167766
+    },
+    {
+      "ttft_s": 0.02284021499986011,
+      "tokens": 512,
+      "decode_tok_s": 169.86186694364685
+    },
+    {
+      "ttft_s": 0.024127862000113964,
+      "tokens": 512,
+      "decode_tok_s": 169.17520549741724
+    }
+  ]
+}
